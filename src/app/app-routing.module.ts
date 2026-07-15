@@ -6,6 +6,7 @@ import { ServicesComponent } from './pages/services/services.component';
 import { BlogComponent } from './pages/blog/blog.component';
 import { TeamComponent } from './pages/team/team.component';
 import { ContactComponent } from './pages/contact/contact.component';
+import { DashBoardComponent } from './pages/dash-board/dash-board.component';
 
 const routes: Routes = [
   {path: '', component: HomeComponent},
@@ -14,7 +15,8 @@ const routes: Routes = [
   {path: 'services', component: ServicesComponent},
   {path: 'blog', component: BlogComponent},
   {path: 'team', component: TeamComponent},
-  {path: 'contact', component: ContactComponent}
+  {path: 'contact', component: ContactComponent},
+  {path: 'db', component:DashBoardComponent}
 ];
 
 @NgModule({

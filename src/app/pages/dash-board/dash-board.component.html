@@ -1,0 +1,77 @@
+<div class="dashboard-container">
+
+  <div class="dashboard-header">
+    <h2>Contact Form Submissions</h2>
+    <p>View all submitted contact requests</p>
+  </div>
+
+  <div class="table-responsive">
+    <table class="contact-table">
+
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Full Name</th>
+          <th>Email</th>
+          <th>Phone Number</th>
+          <th>Project</th>
+          <th>Subject</th>
+          <th>Message</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let contact of contacts; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td>{{ contact.fullName }}</td>
+          <td>{{ contact.email }}</td>
+          <td>{{ contact.phoneNumber }}</td>
+          <td>{{ contact.project }}</td>
+          <td>{{ contact.subject }}</td>
+          <td>{{ contact.message }}</td>
+
+          <td class="action-buttons">
+            <button class="btn btn-primary btn-sm me-2" (click)="editContact(contact)">
+              <i class="fas fa-edit"></i>
+            </button>
+
+            <button class="btn btn-danger btn-sm" (click)="openDeleteModal(contact)">
+              <i class="fas fa-trash"></i>
+            </button>
+          </td>
+        </tr>
+
+        <tr *ngIf="contacts.length === 0">
+          <td colspan="8" class="empty-state">
+            No contact submissions available.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="modal-backdrop-custom" *ngIf="showModal">
+      <div class="delete-modal">
+
+        <h4>Delete Contact</h4>
+
+        <p>
+          Are you sure you want to delete
+          <strong>{{ selectedContact?.fullName }}</strong>?
+        </p>
+
+        <div class="modal-buttons">
+          <button class="btn btn-secondary text-white" (click)="closeModal()">
+            No
+          </button>
+
+          <button class="btn btn-danger" (click)="deleteContact()">
+            Yes, Delete
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</div>

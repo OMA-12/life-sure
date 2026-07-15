@@ -11,6 +11,9 @@ import { ServicesComponent } from './pages/services/services.component';
 import { BlogComponent } from './pages/blog/blog.component';
 import { TeamComponent } from './pages/team/team.component';
 import { ContactComponent } from './pages/contact/contact.component';
+import { ReactiveFormsModule } from '@angular/forms';
+import { HttpClientModule } from '@angular/common/http';
+import { DashBoardComponent } from './pages/dash-board/dash-board.component';
 
 @NgModule({
   declarations: [
@@ -22,11 +25,15 @@ import { ContactComponent } from './pages/contact/contact.component';
     ServicesComponent,
     BlogComponent,
     TeamComponent,
-    ContactComponent
+    ContactComponent,
+    DashBoardComponent,
+    
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    ReactiveFormsModule,
+    HttpClientModule
   ],
   providers: [],
   bootstrap: [AppComponent]

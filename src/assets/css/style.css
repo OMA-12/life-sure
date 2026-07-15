@@ -1,4 +1,4 @@
-
+ 
 /*** Spinner Start ***/
 #spinner {
     opacity: 0;
@@ -345,7 +345,7 @@
 .bg-breadcrumb {
     position: relative;
     overflow: hidden;
-    background: linear-gradient(rgba(1, 95, 201, 0.9), rgba(0, 0, 0, 0.2)), url(../img/bg-breadcrumb.jpg);
+    background: linear-gradient(rgba(158, 201, 1, 0.9), rgba(255, 215, 0, 0.2)), url(../img/capture.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -627,7 +627,7 @@
 
 /*** Footer Start ***/
 .footer {
-    background: var(--bs-dark);
+    background: var(--bs-dark) !important;
 }
 
 .footer .footer-item {
@@ -696,7 +696,7 @@
 
 .footer .footer-item .footer-btn a {
     background: var(--bs-light);
-    color: var(--bs-primary);
+    color: var(--bs-secondary );
 }
 
 .footer .footer-item .footer-btn a:hover {
